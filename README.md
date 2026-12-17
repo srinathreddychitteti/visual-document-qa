@@ -1,5 +1,9 @@
 # Visual Document Q&A
 
+[![CI](https://github.com/srinathreddychitteti/visual-document-qa/actions/workflows/ci.yml/badge.svg)](https://github.com/srinathreddychitteti/visual-document-qa/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Ask questions about PDF documents, including their **charts, tables, diagrams and scanned pages**, and get answers that cite page numbers.
 
 The app uses a multimodal RAG (Retrieval-Augmented Generation) pipeline. A vision model turns every visual element into a detailed text description. That description is indexed next to the document's text, so questions like *"What was the highest bar in the Q3 chart?"* can be answered.
@@ -181,3 +185,7 @@ The tests build small PDFs on the fly and replace the LLM and embeddings with La
 - **Vector store:** ChromaDB
 - **UI:** Streamlit
 - **Agent interface:** FastMCP
+
+## License
+
+[MIT](LICENSE) © Srinath Reddy Chitteti
